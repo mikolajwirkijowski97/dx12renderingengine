@@ -6,10 +6,12 @@
 *.lo
 *.o
 *.obj
+*.tlog # VS Build tracker logs
 
 # Precompiled Headers
 *.gch
 *.pch
+ipch/ # VS IntelliSense PCH
 
 # Linker files
 *.ilk
@@ -39,3 +41,49 @@
 
 # debug information files
 *.dwo
+
+# --- Visual Studio Specific ---
+
+# Visual Studio IDE folder
+# Stores solution-specific user settings, caches, and temp files
+.vs/
+
+# User-specific files
+*.suo
+*.user
+*.sln.docstates
+*.vcxproj.user
+*.vcxproj.filters.user
+
+# Build output directories
+# Ignoring the folders is generally preferred over ignoring
+# individual file types like *.exe, *.dll inside them.
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Rr]eleases/
+x64/
+Win32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# NuGet Package Management
+packages/
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+# Test Results
+[Tt]est[Rr]esult*/
+*.trx
+
+# Caching and old files
+*.sdf
+*.ncb
+*.vssscc
+*.vspscc
+
+# MIDL generated files (for COM)
+*_i.c
+*_p.c
